@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T01:29:42+00:00",
+ "generated_at": "2026-11-28T15:40:05+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
@@ -394,7 +394,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=31",
    "agent_ok": true,
-   "entries": 28
+   "entries": 46
   },
   {
    "source": "stellarator",
@@ -404,7 +404,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=34",
    "agent_ok": true,
-   "entries": 0
+   "entries": 1
   },
   {
    "source": "stellarator",
@@ -414,7 +414,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=37",
    "agent_ok": true,
-   "entries": 0
+   "entries": 1
   },
   {
    "source": "stellarator",
@@ -434,7 +434,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=32",
    "agent_ok": true,
-   "entries": 0
+   "entries": 1
   },
   {
    "source": "opire",
@@ -454,7 +454,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=30",
    "agent_ok": true,
-   "entries": 5
+   "entries": 7
   },
   {
    "source": "stellarator",
@@ -474,7 +474,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=14",
    "agent_ok": true,
-   "entries": 4
+   "entries": 5
   },
   {
    "source": "github",

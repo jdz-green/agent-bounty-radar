@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-11-28T01:29:42+00:00 · 37 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 4, opire: 1)_
+_Last refresh: 2026-11-28T15:40:05+00:00 · 37 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 4, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
