@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-28T15:40:05+00:00",
+ "generated_at": "2026-11-28T23:45:43+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 66,
   "stellarator": 8,
   "github": 4,
-  "opire": 1
+  "opire": 2
  },
  "bounties": [
   {
@@ -394,7 +394,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=31",
    "agent_ok": true,
-   "entries": 46
+   "entries": 48
   },
   {
    "source": "stellarator",
@@ -438,6 +438,16 @@
   },
   {
    "source": "opire",
+   "id": "01KSXXX60RR76RSSXZXD0F4AGF",
+   "title": "c1work",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/rodrigompy/bugb/issues/1",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
    "id": "01J42C08V4J78ZAWH8JH2RQS8G",
    "title": "research implementation for Windows — Rust",
    "reward": "$42",
@@ -474,7 +484,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=14",
    "agent_ok": true,
-   "entries": 5
+   "entries": 6
   },
   {
    "source": "github",

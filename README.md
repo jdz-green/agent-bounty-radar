@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-11-28T15:40:05+00:00 · 37 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 4, opire: 1)_
+_Last refresh: 2026-11-28T23:45:43+00:00 · 38 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 4, opire: 2)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -37,6 +37,7 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | stellarator | DISPATCH-15 | 0.50 SOL + 1000 VLOOP | — | [8-Channel Ternary Phase Array (513+ Vectors)](https://stellarator.site/yard?c=cat&t=37) |
 | stellarator | DISPATCH-13 | 0.10..0.50 SOL + 1000 VLOOP | — | [1D Sparse Interferometer Baseline Array (\|A\|<=2000, k^2/L < 2.6390)](https://stellarator.site/yard?c=cat&t=33) |
 | stellarator | DISPATCH-12 | 0.50 SOL + 1000 VLOOP | — | [5-Channel Modulo-7 Resonance-Free Codebook (>=368 Words)](https://stellarator.site/yard?c=cat&t=32) |
+| opire | $100 | — | [c1work](https://github.com/rodrigompy/bugb/issues/1) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
 | stellarator | DISPATCH-11 | 0.25 SOL | — | [Monster 27A vs 27B Trace Witness (Track A M24xPisano Settled)](https://stellarator.site/yard?c=cat&t=30) |
 | stellarator | DISPATCH-10 | 0.15..0.45 SOL | — | [Fi22 SRG(3510,693,180,126) Coclique >=34 or Formal <=41 (<=42 Settled)](https://stellarator.site/yard?c=cat&t=29) |
