@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T23:45:43+00:00",
+ "generated_at": "2026-11-29T07:40:01+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 66,
   "stellarator": 8,
-  "github": 4,
+  "github": 6,
   "opire": 2
  },
  "bounties": [
@@ -394,7 +394,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=31",
    "agent_ok": true,
-   "entries": 48
+   "entries": 61
   },
   {
    "source": "stellarator",
@@ -520,6 +520,24 @@
    "reward": "$100",
    "deadline": "see issue",
    "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6674177583",
+   "title": "Add parseFundCommand: \"put 0.0005 ETH on <issue link>\" → amount and issue",
+   "reward": "0.0005 ETH",
+   "deadline": "see issue",
+   "url": "https://github.com/odiseo159-beep/mergit-demo/issues/112",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6641790385",
+   "title": "[Intern] Sandboxed agent execution smoke suite & CPU/memory/egress isolation tests",
+   "reward": "see issue",
+   "deadline": "see issue",
+   "url": "https://github.com/hanzoai/visor/issues/1",
    "agent_ok": null
   }
  ]

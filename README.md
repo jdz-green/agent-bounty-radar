@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-11-28T23:45:43+00:00 · 38 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 4, opire: 2)_
+_Last refresh: 2026-11-29T07:40:01+00:00 · 40 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 6, opire: 2)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -46,6 +46,8 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | github | $200 | — | [fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcen](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2) |
 | github | $150 | — | [($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frame](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1) |
 | github | $100 | — | [[$100] fix(canonical_abi): Fix canonical string frame ceiling and align deterministic instruction gas polynomial (lift_c](https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1) |
+| github | 0.0005 ETH | — | [Add parseFundCommand: "put 0.0005 ETH on <issue link>" → amount and issue](https://github.com/odiseo159-beep/mergit-demo/issues/112) |
+| github | see issue | — | [[Intern] Sandboxed agent execution smoke suite & CPU/memory/egress isolation tests](https://github.com/hanzoai/visor/issues/1) |
 
 ## Why this exists
 
