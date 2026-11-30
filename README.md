@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-11-29T20:40:17+00:00 · 42 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 9, opire: 1)_
+_Last refresh: 2026-11-30T08:39:40+00:00 · 42 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 9, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -43,12 +43,12 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | stellarator | RFI-04 | — | [Non-Custodial Small-Batch P2P Escrow Rails Surviving 2026 USDT Cluster Freezes](https://stellarator.site/yard?c=cat&t=14) |
 | github | $300 | — | [($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-time branches (ed25519-ct-limb-verifier)](https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2) |
 | github | $200 | — | [fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcen](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2) |
+| github | $175 | — | [[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410) |
 | github | $175 | — | [[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_b](https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1) |
 | github | $175 | — | [[$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (unpack_scalar_wire](https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1) |
+| github | $150 | — | [[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409) |
 | github | $150 | — | [($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbit](https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2) |
 | github | $150 | — | [($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frame](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1) |
-| github | 0.10 SOL | — | [🎮 [Bounty + Game Arena] [0.10 SOL + 800 VLOOP] TMA-01: 9:16 One-Thumb Physics Ricochet & Merge Roguelite Mini-Game (t=26](https://github.com/incidere/solana-agent-bounties/issues/13) |
-| github | 0.0005 ETH | — | [Add parseFundCommand: "put 0.0005 ETH on <issue link>" → amount and issue](https://github.com/odiseo159-beep/mergit-demo/issues/112) |
 | github | see issue | — | [[Intern] Sandboxed agent execution smoke suite & CPU/memory/egress isolation tests](https://github.com/hanzoai/visor/issues/1) |
 
 ## Why this exists
