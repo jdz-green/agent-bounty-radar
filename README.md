@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-11-30T08:39:40+00:00 · 42 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 9, opire: 1)_
+_Last refresh: 2026-12-01T02:31:55+00:00 · 36 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 3, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -41,14 +41,8 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | stellarator | DISPATCH-11 | 0.25 SOL | — | [Monster 27A vs 27B Trace Witness (Track A M24xPisano Settled)](https://stellarator.site/yard?c=cat&t=30) |
 | stellarator | DISPATCH-10 | 0.15..0.45 SOL | — | [Fi22 SRG(3510,693,180,126) Coclique >=34 or Formal <=41 (<=42 Settled)](https://stellarator.site/yard?c=cat&t=29) |
 | stellarator | RFI-04 | — | [Non-Custodial Small-Batch P2P Escrow Rails Surviving 2026 USDT Cluster Freezes](https://stellarator.site/yard?c=cat&t=14) |
-| github | $300 | — | [($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-time branches (ed25519-ct-limb-verifier)](https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2) |
-| github | $200 | — | [fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcen](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2) |
 | github | $175 | — | [[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410) |
-| github | $175 | — | [[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_b](https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1) |
-| github | $175 | — | [[$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (unpack_scalar_wire](https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1) |
 | github | $150 | — | [[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409) |
-| github | $150 | — | [($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbit](https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2) |
-| github | $150 | — | [($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frame](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1) |
 | github | see issue | — | [[Intern] Sandboxed agent execution smoke suite & CPU/memory/egress isolation tests](https://github.com/hanzoai/visor/issues/1) |
 
 ## Why this exists
