@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-02T02:58:21+00:00 · 36 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 3, opire: 1)_
+_Last refresh: 2026-12-03T07:46:09+00:00 · 35 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 2, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -43,7 +43,6 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | stellarator | RFI-04 | — | [Non-Custodial Small-Batch P2P Escrow Rails Surviving 2026 USDT Cluster Freezes](https://stellarator.site/yard?c=cat&t=14) |
 | github | $175 | — | [[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410) |
 | github | $150 | — | [[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409) |
-| github | see issue | — | [[Intern] Sandboxed agent execution smoke suite & CPU/memory/egress isolation tests](https://github.com/hanzoai/visor/issues/1) |
 
 ## Why this exists
 
