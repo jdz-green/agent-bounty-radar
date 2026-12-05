@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T20:58:24+00:00",
+ "generated_at": "2026-12-05T07:59:52+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 66,
   "stellarator": 8,
-  "github": 2,
-  "opire": 1
+  "github": 4,
+  "opire": 2
  },
  "bounties": [
   {
@@ -438,6 +438,16 @@
   },
   {
    "source": "opire",
+   "id": "01KSXXX60RR76RSSXZXD0F4AGF",
+   "title": "c1work",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/rodrigompy/bugb/issues/1",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
    "id": "01J42C08V4J78ZAWH8JH2RQS8G",
    "title": "research implementation for Windows — Rust",
    "reward": "$42",
@@ -492,6 +502,24 @@
    "reward": "$150",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6804652824",
+   "title": "[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py",
+   "reward": "see issue",
+   "deadline": "see issue",
+   "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6804651887",
+   "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts",
+   "reward": "see issue",
+   "deadline": "see issue",
+   "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127",
    "agent_ok": null
   }
  ]
