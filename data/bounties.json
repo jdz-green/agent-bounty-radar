@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T07:46:53+00:00",
+ "generated_at": "2026-12-06T20:41:29+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 66,
   "stellarator": 8,
-  "github": 5,
+  "github": 8,
   "opire": 1
  },
  "bounties": [
@@ -394,7 +394,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=31",
    "agent_ok": true,
-   "entries": 75
+   "entries": 81
   },
   {
    "source": "stellarator",
@@ -474,7 +474,34 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=14",
    "agent_ok": true,
-   "entries": 12
+   "entries": 13
+  },
+  {
+   "source": "github",
+   "id": "6824317189",
+   "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6824317257",
+   "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6824317128",
+   "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
+   "agent_ok": null
   },
   {
    "source": "github",
