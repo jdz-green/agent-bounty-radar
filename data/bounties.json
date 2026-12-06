@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T20:40:21+00:00",
+ "generated_at": "2026-12-06T07:46:53+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 66,
   "stellarator": 8,
-  "github": 3,
+  "github": 5,
   "opire": 1
  },
  "bounties": [
@@ -394,7 +394,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=31",
    "agent_ok": true,
-   "entries": 74
+   "entries": 75
   },
   {
    "source": "stellarator",
@@ -478,11 +478,29 @@
   },
   {
    "source": "github",
-   "id": "6685161222",
-   "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
-   "reward": "$150",
+   "id": "6821226181",
+   "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+   "reward": "5 USDC",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
+   "url": "https://github.com/siccfo/sic-escrow/issues/3",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6821226096",
+   "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/siccfo/sic-escrow/issues/2",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6821225978",
+   "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/siccfo/sic-escrow/issues/1",
    "agent_ok": null
   },
   {
