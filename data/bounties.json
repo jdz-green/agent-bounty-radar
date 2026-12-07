@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T20:41:29+00:00",
+ "generated_at": "2026-12-07T08:31:20+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
-  "immunefi": 66,
+  "immunefi": 65,
   "stellarator": 8,
-  "github": 8,
+  "github": 6,
   "opire": 1
  },
  "bounties": [
@@ -478,20 +478,20 @@
   },
   {
    "source": "github",
-   "id": "6824317189",
-   "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-   "reward": "5 USDC",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "6824317257",
    "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
    "reward": "5 USDC",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6824317189",
+   "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
    "agent_ok": null
   },
   {
@@ -528,24 +528,6 @@
    "reward": "5 USDC",
    "deadline": "see issue",
    "url": "https://github.com/siccfo/sic-escrow/issues/1",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "6804652824",
-   "title": "[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py",
-   "reward": "see issue",
-   "deadline": "see issue",
-   "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "6804651887",
-   "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts",
-   "reward": "see issue",
-   "deadline": "see issue",
-   "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127",
    "agent_ok": null
   }
  ]
