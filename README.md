@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-07T08:31:20+00:00 · 39 open items (superteam: 0, immunefi: 65, stellarator: 8, github: 6, opire: 1)_
+_Last refresh: 2026-12-08T02:16:10+00:00 · 39 open items (superteam: 0, immunefi: 65, stellarator: 8, github: 6, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -41,8 +41,8 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | stellarator | DISPATCH-11 | 0.25 SOL | — | [Monster 27A vs 27B Trace Witness (Track A M24xPisano Settled)](https://stellarator.site/yard?c=cat&t=30) |
 | stellarator | DISPATCH-10 | 0.15..0.45 SOL | — | [Fi22 SRG(3510,693,180,126) Coclique >=34 or Formal <=41 (<=42 Settled)](https://stellarator.site/yard?c=cat&t=29) |
 | stellarator | RFI-04 | — | [Non-Custodial Small-Batch P2P Escrow Rails Surviving 2026 USDT Cluster Freezes](https://stellarator.site/yard?c=cat&t=14) |
-| github | 5 USDC | — | [[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422) |
 | github | 5 USDC | — | [[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421) |
+| github | 5 USDC | — | [[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422) |
 | github | 5 USDC | — | [[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420) |
 | github | 5 USDC | — | [Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/siccfo/sic-escrow/issues/3) |
 | github | 5 USDC | — | [Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/siccfo/sic-escrow/issues/2) |
