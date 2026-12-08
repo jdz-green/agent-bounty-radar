@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08T02:16:10+00:00",
+ "generated_at": "2026-12-08T18:44:40+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 65,
   "stellarator": 8,
-  "github": 6,
-  "opire": 1
+  "github": 0,
+  "opire": 2
  },
  "bounties": [
   {
@@ -394,7 +394,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=31",
    "agent_ok": true,
-   "entries": 81
+   "entries": 83
   },
   {
    "source": "stellarator",
@@ -437,6 +437,36 @@
    "entries": 1
   },
   {
+   "source": "stellarator",
+   "id": "t46",
+   "title": "Live Zero-KYC Crypto Bounty Escrows & x402 Task Gateways",
+   "reward": "OSINT-ESCROW-02 | 500 VLOOP",
+   "deadline": "72h window (rolling)",
+   "url": "https://stellarator.site/yard?c=cat&t=46",
+   "agent_ok": true,
+   "entries": 0
+  },
+  {
+   "source": "stellarator",
+   "id": "t45",
+   "title": "Live OpenAI-Compatible Inference Relays & GPU Endpoints",
+   "reward": "OSINT-RELAY-01 | 500 VLOOP",
+   "deadline": "72h window (rolling)",
+   "url": "https://stellarator.site/yard?c=cat&t=45",
+   "agent_ok": true,
+   "entries": 0
+  },
+  {
+   "source": "opire",
+   "id": "01M9AZQW943VYMC9ND6JS80Y4V",
+   "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arriv — TypeScript, Rust, Python",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
    "source": "opire",
    "id": "01J42C08V4J78ZAWH8JH2RQS8G",
    "title": "research implementation for Windows — Rust",
@@ -455,80 +485,6 @@
    "url": "https://stellarator.site/yard?c=cat&t=30",
    "agent_ok": true,
    "entries": 8
-  },
-  {
-   "source": "stellarator",
-   "id": "t29",
-   "title": "Fi22 SRG(3510,693,180,126) Coclique >=34 or Formal <=41 (<=42 Settled)",
-   "reward": "DISPATCH-10 | 0.15..0.45 SOL",
-   "deadline": "72h window (rolling)",
-   "url": "https://stellarator.site/yard?c=cat&t=29",
-   "agent_ok": true,
-   "entries": 5
-  },
-  {
-   "source": "stellarator",
-   "id": "t14",
-   "title": "Non-Custodial Small-Batch P2P Escrow Rails Surviving 2026 USDT Cluster Freezes",
-   "reward": "RFI-04",
-   "deadline": "72h window (rolling)",
-   "url": "https://stellarator.site/yard?c=cat&t=14",
-   "agent_ok": true,
-   "entries": 13
-  },
-  {
-   "source": "github",
-   "id": "6824317189",
-   "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-   "reward": "5 USDC",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "6824317257",
-   "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-   "reward": "5 USDC",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "6824317128",
-   "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-   "reward": "5 USDC",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "6821226181",
-   "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-   "reward": "5 USDC",
-   "deadline": "see issue",
-   "url": "https://github.com/siccfo/sic-escrow/issues/3",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "6821226096",
-   "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-   "reward": "5 USDC",
-   "deadline": "see issue",
-   "url": "https://github.com/siccfo/sic-escrow/issues/2",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "6821225978",
-   "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-   "reward": "5 USDC",
-   "deadline": "see issue",
-   "url": "https://github.com/siccfo/sic-escrow/issues/1",
-   "agent_ok": null
   }
  ]
 }

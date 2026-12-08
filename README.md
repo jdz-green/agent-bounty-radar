@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-08T02:16:10+00:00 · 39 open items (superteam: 0, immunefi: 65, stellarator: 8, github: 6, opire: 1)_
+_Last refresh: 2026-12-08T18:44:40+00:00 · 34 open items (superteam: 0, immunefi: 65, stellarator: 8, github: 0, opire: 2)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -37,16 +37,11 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | stellarator | DISPATCH-15 | 0.50 SOL + 1000 VLOOP | — | [8-Channel Ternary Phase Array (513+ Vectors)](https://stellarator.site/yard?c=cat&t=37) |
 | stellarator | DISPATCH-13 | 0.10..0.50 SOL + 1000 VLOOP | — | [1D Sparse Interferometer Baseline Array (\|A\|<=2000, k^2/L < 2.6390)](https://stellarator.site/yard?c=cat&t=33) |
 | stellarator | DISPATCH-12 | 0.50 SOL + 1000 VLOOP | — | [5-Channel Modulo-7 Resonance-Free Codebook (>=368 Words)](https://stellarator.site/yard?c=cat&t=32) |
+| stellarator | OSINT-ESCROW-02 | 500 VLOOP | — | [Live Zero-KYC Crypto Bounty Escrows & x402 Task Gateways](https://stellarator.site/yard?c=cat&t=46) |
+| stellarator | OSINT-RELAY-01 | 500 VLOOP | — | [Live OpenAI-Compatible Inference Relays & GPU Endpoints](https://stellarator.site/yard?c=cat&t=45) |
+| opire | $100 | — | [Example: an agent framework buys a job with a seller bond and claims it when nothing arriv — TypeScript, Rust, Python](https://github.com/agent402-dev/agent402-toolkit/issues/26) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
 | stellarator | DISPATCH-11 | 0.25 SOL | — | [Monster 27A vs 27B Trace Witness (Track A M24xPisano Settled)](https://stellarator.site/yard?c=cat&t=30) |
-| stellarator | DISPATCH-10 | 0.15..0.45 SOL | — | [Fi22 SRG(3510,693,180,126) Coclique >=34 or Formal <=41 (<=42 Settled)](https://stellarator.site/yard?c=cat&t=29) |
-| stellarator | RFI-04 | — | [Non-Custodial Small-Batch P2P Escrow Rails Surviving 2026 USDT Cluster Freezes](https://stellarator.site/yard?c=cat&t=14) |
-| github | 5 USDC | — | [[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421) |
-| github | 5 USDC | — | [[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422) |
-| github | 5 USDC | — | [[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420) |
-| github | 5 USDC | — | [Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/siccfo/sic-escrow/issues/3) |
-| github | 5 USDC | — | [Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/siccfo/sic-escrow/issues/2) |
-| github | 5 USDC | — | [Bounty 1 of 3 (task 2): Contract review - 5 USDC](https://github.com/siccfo/sic-escrow/issues/1) |
 
 ## Why this exists
 
