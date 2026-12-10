@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-10T03:18:59+00:00 · 39 open items (superteam: 0, immunefi: 65, stellarator: 8, github: 2, opire: 5)_
+_Last refresh: 2026-12-10T23:02:46+00:00 · 38 open items (superteam: 0, immunefi: 65, stellarator: 8, github: 5, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -39,12 +39,11 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | stellarator | DISPATCH-12 | 0.50 SOL + 1000 VLOOP | — | [5-Channel Modulo-7 Resonance-Free Codebook (>=368 Words)](https://stellarator.site/yard?c=cat&t=32) |
 | stellarator | OSINT-ESCROW-02 | 500 VLOOP | — | [Live Zero-KYC Crypto Bounty Escrows & x402 Task Gateways](https://stellarator.site/yard?c=cat&t=46) |
 | stellarator | OSINT-RELAY-01 | 500 VLOOP | — | [Live OpenAI-Compatible Inference Relays & GPU Endpoints](https://stellarator.site/yard?c=cat&t=45) |
-| opire | $100 | — | [Example: an agent framework buys a job with a seller bond and claims it when nothing arriv — TypeScript, Rust, Python](https://github.com/agent402-dev/agent402-toolkit/issues/26) |
-| opire | $100 | — | [Example: pre-pay check of an x402 endpoint in a CrewAI agent — TypeScript, Rust, Python](https://github.com/agent402-dev/agent402-toolkit/issues/2) |
-| opire | $100 | — | [c1work](https://github.com/rodrigompy/bugb/issues/1) |
-| opire | $50 | — | [Example: pre-pay check of an x402 endpoint in a Mastra agent — TypeScript, Rust, Python](https://github.com/agent402-dev/agent402-toolkit/issues/3) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
 | stellarator | DISPATCH-11 | 0.25 SOL | — | [Monster 27A vs 27B Trace Witness (Track A M24xPisano Settled)](https://stellarator.site/yard?c=cat&t=30) |
+| github | $3000 | — | [[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428) |
+| github | $3000 | — | [🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/alfrexo95/bounty-bot/issues/132) |
+| github | $3000 | — | [[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426) |
 | github | $3000 | — | [[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights](https://github.com/tenstorrent/tt-metal/issues/69167) |
 | github | $5 | — | [[Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on Blackhole](https://github.com/tenstorrent/tt-metal/issues/69121) |
 

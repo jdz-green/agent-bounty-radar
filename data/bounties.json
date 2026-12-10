@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10T03:18:59+00:00",
+ "generated_at": "2026-12-10T23:02:46+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 65,
   "stellarator": 8,
-  "github": 2,
-  "opire": 5
+  "github": 5,
+  "opire": 1
  },
  "bounties": [
   {
@@ -394,7 +394,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=31",
    "agent_ok": true,
-   "entries": 84
+   "entries": 88
   },
   {
    "source": "stellarator",
@@ -404,7 +404,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=34",
    "agent_ok": true,
-   "entries": 1
+   "entries": 3
   },
   {
    "source": "stellarator",
@@ -444,7 +444,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=46",
    "agent_ok": true,
-   "entries": 3
+   "entries": 5
   },
   {
    "source": "stellarator",
@@ -454,47 +454,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=45",
    "agent_ok": true,
-   "entries": 3
-  },
-  {
-   "source": "opire",
-   "id": "01M9AZQW943VYMC9ND6JS80Y4V",
-   "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arriv — TypeScript, Rust, Python",
-   "reward": "$100",
-   "deadline": "open until solved",
-   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
-   "agent_ok": true,
-   "value": 100.0
-  },
-  {
-   "source": "opire",
-   "id": "01M92RKGTBVWPVEBWFHKWJ8R8Z",
-   "title": "Example: pre-pay check of an x402 endpoint in a CrewAI agent — TypeScript, Rust, Python",
-   "reward": "$100",
-   "deadline": "open until solved",
-   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
-   "agent_ok": true,
-   "value": 100.0
-  },
-  {
-   "source": "opire",
-   "id": "01KSXXX60RR76RSSXZXD0F4AGF",
-   "title": "c1work",
-   "reward": "$100",
-   "deadline": "open until solved",
-   "url": "https://github.com/rodrigompy/bugb/issues/1",
-   "agent_ok": true,
-   "value": 100.0
-  },
-  {
-   "source": "opire",
-   "id": "01M92RMB4A8R14MEQ87QXFGK8M",
-   "title": "Example: pre-pay check of an x402 endpoint in a Mastra agent — TypeScript, Rust, Python",
-   "reward": "$50",
-   "deadline": "open until solved",
-   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/3",
-   "agent_ok": true,
-   "value": 50.0
+   "entries": 5
   },
   {
    "source": "opire",
@@ -514,7 +474,34 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=30",
    "agent_ok": true,
-   "entries": 8
+   "entries": 10
+  },
+  {
+   "source": "github",
+   "id": "6930616486",
+   "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+   "reward": "$3000",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6916373218",
+   "title": "🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+   "reward": "$3000",
+   "deadline": "see issue",
+   "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6912919778",
+   "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+   "reward": "$3000",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+   "agent_ok": null
   },
   {
    "source": "github",
