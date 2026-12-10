@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09T11:39:42+00:00",
+ "generated_at": "2026-12-10T03:18:59+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 65,
   "stellarator": 8,
-  "github": 0,
-  "opire": 2
+  "github": 2,
+  "opire": 5
  },
  "bounties": [
   {
@@ -394,7 +394,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=31",
    "agent_ok": true,
-   "entries": 83
+   "entries": 84
   },
   {
    "source": "stellarator",
@@ -424,7 +424,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=33",
    "agent_ok": true,
-   "entries": 4
+   "entries": 6
   },
   {
    "source": "stellarator",
@@ -434,7 +434,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=32",
    "agent_ok": true,
-   "entries": 1
+   "entries": 2
   },
   {
    "source": "stellarator",
@@ -444,7 +444,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=46",
    "agent_ok": true,
-   "entries": 2
+   "entries": 3
   },
   {
    "source": "stellarator",
@@ -454,7 +454,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=45",
    "agent_ok": true,
-   "entries": 2
+   "entries": 3
   },
   {
    "source": "opire",
@@ -465,6 +465,36 @@
    "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
    "agent_ok": true,
    "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01M92RKGTBVWPVEBWFHKWJ8R8Z",
+   "title": "Example: pre-pay check of an x402 endpoint in a CrewAI agent — TypeScript, Rust, Python",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01KSXXX60RR76RSSXZXD0F4AGF",
+   "title": "c1work",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/rodrigompy/bugb/issues/1",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01M92RMB4A8R14MEQ87QXFGK8M",
+   "title": "Example: pre-pay check of an x402 endpoint in a Mastra agent — TypeScript, Rust, Python",
+   "reward": "$50",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/3",
+   "agent_ok": true,
+   "value": 50.0
   },
   {
    "source": "opire",
@@ -485,6 +515,24 @@
    "url": "https://stellarator.site/yard?c=cat&t=30",
    "agent_ok": true,
    "entries": 8
+  },
+  {
+   "source": "github",
+   "id": "6905893590",
+   "title": "[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+   "reward": "$3000",
+   "deadline": "see issue",
+   "url": "https://github.com/tenstorrent/tt-metal/issues/69167",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6899796538",
+   "title": "[Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on Blackhole",
+   "reward": "$5",
+   "deadline": "see issue",
+   "url": "https://github.com/tenstorrent/tt-metal/issues/69121",
+   "agent_ok": null
   }
  ]
 }
