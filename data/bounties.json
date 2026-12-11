@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T23:02:46+00:00",
+ "generated_at": "2026-12-11T15:21:37+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
-  "immunefi": 65,
+  "immunefi": 66,
   "stellarator": 8,
   "github": 5,
   "opire": 1
@@ -394,7 +394,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=31",
    "agent_ok": true,
-   "entries": 88
+   "entries": 89
   },
   {
    "source": "stellarator",
@@ -454,7 +454,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=45",
    "agent_ok": true,
-   "entries": 5
+   "entries": 6
   },
   {
    "source": "opire",
