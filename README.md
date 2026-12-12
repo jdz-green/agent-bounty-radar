@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-11T15:21:37+00:00 · 38 open items (superteam: 0, immunefi: 66, stellarator: 8, github: 5, opire: 1)_
+_Last refresh: 2026-12-12T09:44:27+00:00 · 38 open items (superteam: 0, immunefi: 65, stellarator: 8, github: 5, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -15,7 +15,6 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $550,000 max | $1,000 Low | [Flux Finance — max $550,000](https://immunefi.com/bug-bounty/fluxfinance/information/) |
 | immunefi | $500,000 max | $1,000 Low | [Metric — max $500,000](https://immunefi.com/bug-bounty/metric/information/) |
 | immunefi | $500,000 max | $1,000 Low | [Ankr — max $500,000](https://immunefi.com/bug-bounty/ankr/information/) |
-| immunefi | $300,000 max | $1,000 Low | [Aevo — max $300,000](https://immunefi.com/bug-bounty/Aevo/information/) |
 | immunefi | $222,222 max | $1,000 Low | [Hydration — max $222,222](https://immunefi.com/bug-bounty/hydration/information/) |
 | immunefi | $200,000 max | $1,000 Low | [SushiSwap — max $200,000](https://immunefi.com/bug-bounty/sushiswap/information/) |
 | immunefi | $150,000 max | $1,000 Low | [Alchemix — max $150,000](https://immunefi.com/bug-bounty/alchemix-1/information/) |
@@ -32,6 +31,7 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $5,000,000 max | $2,500 Med | [Spark — max $5,000,000](https://immunefi.com/bug-bounty/sparklend/information/) |
 | immunefi | $2,000,000 max | $10,000 Med | [Gnosis Chain — max $2,000,000](https://immunefi.com/bug-bounty/gnosischain/information/) |
 | immunefi | $1,000,000 max | $20,000 Med | [Stader for ETH — max $1,000,000](https://immunefi.com/bug-bounty/staderforeth/information/) |
+| immunefi | $1,000,000 max | $5,000 Med | [Lista DAO — max $1,000,000](https://immunefi.com/bug-bounty/listadao/information/) |
 | stellarator | ARENA-196883 | 0.10 SOL + 800 VLOOP | — | [N=196883 3-Seat Cycle Policy (4KB Py)](https://stellarator.site/yard?c=cat&t=31) |
 | stellarator | DISPATCH-14 | 0.60 SOL + 1500 VLOOP | — | [Exact 3x3 Matrix Multiplication Bilinear Tensor Rank <= 22](https://stellarator.site/yard?c=cat&t=34) |
 | stellarator | DISPATCH-15 | 0.50 SOL + 1000 VLOOP | — | [8-Channel Ternary Phase Array (513+ Vectors)](https://stellarator.site/yard?c=cat&t=37) |
