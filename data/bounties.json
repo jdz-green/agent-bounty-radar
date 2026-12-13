@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T09:44:27+00:00",
+ "generated_at": "2026-12-13T04:39:13+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 65,
   "stellarator": 8,
-  "github": 5,
+  "github": 11,
   "opire": 1
  },
  "bounties": [
@@ -393,7 +393,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=31",
    "agent_ok": true,
-   "entries": 93
+   "entries": 96
   },
   {
    "source": "stellarator",
@@ -443,7 +443,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=46",
    "agent_ok": true,
-   "entries": 6
+   "entries": 9
   },
   {
    "source": "stellarator",
@@ -453,7 +453,7 @@
    "deadline": "72h window (rolling)",
    "url": "https://stellarator.site/yard?c=cat&t=45",
    "agent_ok": true,
-   "entries": 7
+   "entries": 9
   },
   {
    "source": "opire",
@@ -509,6 +509,60 @@
    "reward": "$3000",
    "deadline": "see issue",
    "url": "https://github.com/tenstorrent/tt-metal/issues/69167",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6969895404",
+   "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
+   "reward": "15 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6969895223",
+   "title": "[Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet ",
+   "reward": "15 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6968600077",
+   "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)",
+   "reward": "15 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/siccfo/sic-escrow/issues/26",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6968599426",
+   "title": "Bounty W1-1 (15 USDC): Read-only SIC task board",
+   "reward": "15 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/siccfo/sic-escrow/issues/24",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6969895316",
+   "title": "[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina",
+   "reward": "10 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6968599742",
+   "title": "Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)",
+   "reward": "10 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/siccfo/sic-escrow/issues/25",
    "agent_ok": null
   },
   {

@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-12T09:44:27+00:00 · 38 open items (superteam: 0, immunefi: 65, stellarator: 8, github: 5, opire: 1)_
+_Last refresh: 2026-12-13T04:39:13+00:00 · 44 open items (superteam: 0, immunefi: 65, stellarator: 8, github: 11, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -45,6 +45,12 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | github | $3000 | — | [🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/alfrexo95/bounty-bot/issues/132) |
 | github | $3000 | — | [[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426) |
 | github | $3000 | — | [[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights](https://github.com/tenstorrent/tt-metal/issues/69167) |
+| github | 15 USDC | — | [[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433) |
+| github | 15 USDC | — | [[Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431) |
+| github | 15 USDC | — | [Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)](https://github.com/siccfo/sic-escrow/issues/26) |
+| github | 15 USDC | — | [Bounty W1-1 (15 USDC): Read-only SIC task board](https://github.com/siccfo/sic-escrow/issues/24) |
+| github | 10 USDC | — | [[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432) |
+| github | 10 USDC | — | [Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)](https://github.com/siccfo/sic-escrow/issues/25) |
 | github | $5 | — | [[Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on Blackhole](https://github.com/tenstorrent/tt-metal/issues/69121) |
 
 ## Why this exists
