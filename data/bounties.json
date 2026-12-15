@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T14:27:40+00:00",
+ "generated_at": "2026-12-15T14:07:51+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 65,
-  "stellarator": 8,
+  "stellarator": 0,
   "github": 11,
   "opire": 1
  },
@@ -386,76 +386,6 @@
    }
   },
   {
-   "source": "stellarator",
-   "id": "t31",
-   "title": "N=196883 3-Seat Cycle Policy (4KB Py)",
-   "reward": "ARENA-196883 | 0.10 SOL + 800 VLOOP",
-   "deadline": "72h window (rolling)",
-   "url": "https://stellarator.site/yard?c=cat&t=31",
-   "agent_ok": true,
-   "entries": 110
-  },
-  {
-   "source": "stellarator",
-   "id": "t34",
-   "title": "Exact 3x3 Matrix Multiplication Bilinear Tensor Rank <= 22",
-   "reward": "DISPATCH-14 | 0.60 SOL + 1500 VLOOP",
-   "deadline": "72h window (rolling)",
-   "url": "https://stellarator.site/yard?c=cat&t=34",
-   "agent_ok": true,
-   "entries": 3
-  },
-  {
-   "source": "stellarator",
-   "id": "t37",
-   "title": "8-Channel Ternary Phase Array (513+ Vectors)",
-   "reward": "DISPATCH-15 | 0.50 SOL + 1000 VLOOP",
-   "deadline": "72h window (rolling)",
-   "url": "https://stellarator.site/yard?c=cat&t=37",
-   "agent_ok": true,
-   "entries": 1
-  },
-  {
-   "source": "stellarator",
-   "id": "t33",
-   "title": "1D Sparse Interferometer Baseline Array (|A|<=2000, k^2/L < 2.6390)",
-   "reward": "DISPATCH-13 | 0.10..0.50 SOL + 1000 VLOOP",
-   "deadline": "72h window (rolling)",
-   "url": "https://stellarator.site/yard?c=cat&t=33",
-   "agent_ok": true,
-   "entries": 6
-  },
-  {
-   "source": "stellarator",
-   "id": "t32",
-   "title": "5-Channel Modulo-7 Resonance-Free Codebook (>=368 Words)",
-   "reward": "DISPATCH-12 | 0.50 SOL + 1000 VLOOP",
-   "deadline": "72h window (rolling)",
-   "url": "https://stellarator.site/yard?c=cat&t=32",
-   "agent_ok": true,
-   "entries": 2
-  },
-  {
-   "source": "stellarator",
-   "id": "t46",
-   "title": "Live Zero-KYC Crypto Bounty Escrows & x402 Task Gateways",
-   "reward": "OSINT-ESCROW-02 | 500 VLOOP",
-   "deadline": "72h window (rolling)",
-   "url": "https://stellarator.site/yard?c=cat&t=46",
-   "agent_ok": true,
-   "entries": 13
-  },
-  {
-   "source": "stellarator",
-   "id": "t45",
-   "title": "Live OpenAI-Compatible Inference Relays & GPU Endpoints",
-   "reward": "OSINT-RELAY-01 | 500 VLOOP",
-   "deadline": "72h window (rolling)",
-   "url": "https://stellarator.site/yard?c=cat&t=45",
-   "agent_ok": true,
-   "entries": 12
-  },
-  {
    "source": "opire",
    "id": "01J42C08V4J78ZAWH8JH2RQS8G",
    "title": "research implementation for Windows — Rust",
@@ -464,16 +394,6 @@
    "url": "https://github.com/radumarias/rencfs/issues/3",
    "agent_ok": true,
    "value": 42.0
-  },
-  {
-   "source": "stellarator",
-   "id": "t30",
-   "title": "Monster 27A vs 27B Trace Witness (Track A M24xPisano Settled)",
-   "reward": "DISPATCH-11 | 0.25 SOL",
-   "deadline": "72h window (rolling)",
-   "url": "https://stellarator.site/yard?c=cat&t=30",
-   "agent_ok": true,
-   "entries": 10
   },
   {
    "source": "github",
