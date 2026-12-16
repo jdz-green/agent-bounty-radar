@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-15T14:07:51+00:00 · 36 open items (superteam: 0, immunefi: 65, stellarator: 0, github: 11, opire: 1)_
+_Last refresh: 2026-12-16T08:40:58+00:00 · 37 open items (superteam: 0, immunefi: 65, stellarator: 0, github: 24, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -33,17 +33,18 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $1,000,000 max | $20,000 Med | [Stader for ETH — max $1,000,000](https://immunefi.com/bug-bounty/staderforeth/information/) |
 | immunefi | $1,000,000 max | $5,000 Med | [Lista DAO — max $1,000,000](https://immunefi.com/bug-bounty/listadao/information/) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
-| github | $3000 | — | [[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428) |
-| github | $3000 | — | [🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/alfrexo95/bounty-bot/issues/132) |
-| github | $3000 | — | [[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426) |
-| github | $3000 | — | [[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights](https://github.com/tenstorrent/tt-metal/issues/69167) |
-| github | 15 USDC | — | [[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433) |
-| github | 15 USDC | — | [[Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431) |
-| github | 15 USDC | — | [Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)](https://github.com/siccfo/sic-escrow/issues/26) |
-| github | 15 USDC | — | [Bounty W1-1 (15 USDC): Read-only SIC task board](https://github.com/siccfo/sic-escrow/issues/24) |
-| github | 10 USDC | — | [[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432) |
-| github | 10 USDC | — | [Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)](https://github.com/siccfo/sic-escrow/issues/25) |
-| github | $5 | — | [[Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on Blackhole](https://github.com/tenstorrent/tt-metal/issues/69121) |
+| github | $3000 | — | [[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#44](https://github.com/digitopia376-sketch/bounty-board/issues/24) |
+| github | $3000 | — | [[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#44](https://github.com/digitopia376-sketch/bounty-board/issues/23) |
+| github | $3000 | — | [[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [B](https://github.com/digitopia376-sketch/bounty-board/issues/22) |
+| github | $3000 | — | [[Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linea](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4436) |
+| github | $3000 | — | [[Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [Bou](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4437) |
+| github | $3000 | — | [[Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4435) |
+| github | $3000 | — | [[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for D](https://github.com/digitopia376-sketch/bounty-board/issues/6) |
+| github | $3000 | — | [[BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/digitopia376-sketch/bounty-board/issues/5) |
+| github | $3000 | — | [[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias re](https://github.com/digitopia376-sketch/bounty-board/issues/4) |
+| github | $925 | — | [[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4438 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431](https://github.com/digitopia376-sketch/bounty-board/issues/21) |
+| github | $925 | — | [[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4439 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432](https://github.com/digitopia376-sketch/bounty-board/issues/20) |
+| github | $925 | — | [[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433](https://github.com/digitopia376-sketch/bounty-board/issues/19) |
 
 ## Why this exists
 
