@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T13:24:28+00:00",
+ "generated_at": "2026-12-17T22:14:06+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 64,
   "stellarator": 0,
-  "github": 50,
+  "github": 49,
   "opire": 1
  },
  "bounties": [
@@ -396,6 +396,15 @@
   },
   {
    "source": "github",
+   "id": "7082061575",
+   "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000",
+   "reward": "$5000",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
    "id": "7074110900",
    "title": "[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bou",
    "reward": "$5000",
@@ -423,24 +432,6 @@
   },
   {
    "source": "github",
-   "id": "7071782153",
-   "title": "[BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 ",
-   "reward": "$5000",
-   "deadline": "see issue",
-   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/52",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7071700014",
-   "title": "[BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportunityies found",
-   "reward": "$5000",
-   "deadline": "see issue",
-   "url": "https://github.com/digitopia376-sketch/bounty-board/issues/69",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "7068314914",
    "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000",
    "reward": "$5000",
@@ -459,29 +450,11 @@
   },
   {
    "source": "github",
-   "id": "7064743430",
-   "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4478 — [Bounty] 🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty",
-   "reward": "$3000",
-   "deadline": "see issue",
-   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/41",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "7068314777",
    "title": "[Bounty] [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000",
    "reward": "$2000",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4495",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7064742414",
-   "title": "[BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $",
-   "reward": "$2000",
-   "deadline": "see issue",
-   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/39",
    "agent_ok": null
   },
   {
@@ -495,11 +468,38 @@
   },
   {
    "source": "github",
-   "id": "7064744439",
-   "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4477 — [Bounty] 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-p",
-   "reward": "$925",
+   "id": "7082061102",
+   "title": "[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] ",
+   "reward": "$430",
    "deadline": "see issue",
-   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/43",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7074112171",
+   "title": "[BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty",
+   "reward": "$430",
+   "deadline": "see issue",
+   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/57",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7074084736",
+   "title": "[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15",
+   "reward": "$430",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7074084941",
+   "title": "[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
+   "reward": "$430",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498",
    "agent_ok": null
   }
  ]
