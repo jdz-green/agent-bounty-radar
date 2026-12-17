@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T06:05:00+00:00",
+ "generated_at": "2026-12-17T13:24:28+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
-  "immunefi": 65,
+  "immunefi": 64,
   "stellarator": 0,
   "github": 50,
   "opire": 1
@@ -263,22 +263,6 @@
   },
   {
    "source": "immunefi",
-   "id": "derive",
-   "title": "Derive — max $50,000",
-   "reward": "$50,000 max",
-   "deadline": "rolling",
-   "url": "https://immunefi.com/bug-bounty/derive/information/",
-   "agent_ok": true,
-   "min_payout": 500,
-   "tiers": {
-    "Critical": 50000,
-    "High": 5000,
-    "Medium": 2000,
-    "Low": 500
-   }
-  },
-  {
-   "source": "immunefi",
    "id": "ichi",
    "title": "Ichi — max $50,000",
    "reward": "$50,000 max",
@@ -386,6 +370,21 @@
    }
   },
   {
+   "source": "immunefi",
+   "id": "pancakeswap",
+   "title": "PancakeSwap — max $1,000,000",
+   "reward": "$1,000,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/pancakeswap/information/",
+   "agent_ok": true,
+   "min_payout": 1500,
+   "tiers": {
+    "Critical": 1000000,
+    "High": 20000,
+    "Medium": 1500
+   }
+  },
+  {
    "source": "opire",
    "id": "01J42C08V4J78ZAWH8JH2RQS8G",
    "title": "research implementation for Windows — Rust",
@@ -397,38 +396,56 @@
   },
   {
    "source": "github",
+   "id": "7074110900",
+   "title": "[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bou",
+   "reward": "$5000",
+   "deadline": "see issue",
+   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/55",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7074085695",
+   "title": "[Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportuni",
+   "reward": "$5000",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7074085525",
+   "title": "[Bounty] [BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-elope",
+   "reward": "$5000",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4501",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7071782153",
+   "title": "[BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 ",
+   "reward": "$5000",
+   "deadline": "see issue",
+   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/52",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7071700014",
+   "title": "[BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportunityies found",
+   "reward": "$5000",
+   "deadline": "see issue",
+   "url": "https://github.com/digitopia376-sketch/bounty-board/issues/69",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
    "id": "7068314914",
    "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000",
    "reward": "$5000",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4496",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7064741892",
-   "title": "[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $",
-   "reward": "$5000",
-   "deadline": "see issue",
-   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/38",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7064736585",
-   "title": "[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance",
-   "reward": "$5000",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4482",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7064734847",
-   "title": "[Bounty] [BOUNTY $5000] digitopia376-sketch/bounty-board#36 — [BOUNTY $5000] tenstorrent/",
-   "reward": "$5000",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4471",
    "agent_ok": null
   },
   {
@@ -451,56 +468,38 @@
   },
   {
    "source": "github",
-   "id": "7064735958",
-   "title": "[Bounty] 🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza",
-   "reward": "$3000",
+   "id": "7068314777",
+   "title": "[Bounty] [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000",
+   "reward": "$2000",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4478",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4495",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7064735453",
-   "title": "[Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#139 — 🪙 [Web3] [BOUNTY $3000] zhangjiayang68",
-   "reward": "$3000",
+   "id": "7064742414",
+   "title": "[BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $",
+   "reward": "$2000",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4475",
+   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/39",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7064734516",
-   "title": "[Bounty] [BOUNTY $3000] digitopia376-sketch/bounty-board#24 — [BOUNTY $3000] zhangjiayang",
-   "reward": "$3000",
+   "id": "7068314216",
+   "title": "[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4477 — [Bounty] 🪙 [Web3] [BOUN",
+   "reward": "$925",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4469",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4491",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7064734665",
-   "title": "[Bounty] [BOUNTY $3000] digitopia376-sketch/bounty-board#35 — [BOUNTY $3000] zhangjiayang",
-   "reward": "$3000",
+   "id": "7064744439",
+   "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4477 — [Bounty] 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-p",
+   "reward": "$925",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4470",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7064734363",
-   "title": "[Bounty] [BOUNTY $3000] digitopia376-sketch/bounty-board#23 — [BOUNTY $3000] zhangjiayang",
-   "reward": "$3000",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4468",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7064734194",
-   "title": "[Bounty] [BOUNTY $3000] digitopia376-sketch/bounty-board#22 — [BOUNTY $3000] zhangjiayang",
-   "reward": "$3000",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4467",
+   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/43",
    "agent_ok": null
   }
  ]
