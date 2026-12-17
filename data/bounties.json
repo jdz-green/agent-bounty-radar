@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T21:13:05+00:00",
+ "generated_at": "2026-12-17T06:05:00+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 65,
   "stellarator": 0,
-  "github": 28,
+  "github": 50,
   "opire": 1
  },
  "bounties": [
@@ -397,110 +397,110 @@
   },
   {
    "source": "github",
-   "id": "7056994698",
-   "title": "[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors",
+   "id": "7068314914",
+   "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000",
    "reward": "$5000",
    "deadline": "see issue",
-   "url": "https://github.com/digitopia376-sketch/bounty-board/issues/36",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4496",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7057400003",
-   "title": "🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza",
-   "reward": "$3000",
+   "id": "7064741892",
+   "title": "[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $",
+   "reward": "$5000",
    "deadline": "see issue",
-   "url": "https://github.com/alfrexo95/bounty-bot/issues/139",
+   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/38",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7056193780",
-   "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4444 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#44",
-   "reward": "$3000",
+   "id": "7064736585",
+   "title": "[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance",
+   "reward": "$5000",
    "deadline": "see issue",
-   "url": "https://github.com/digitopia376-sketch/bounty-board/issues/35",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4482",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7056034309",
-   "title": "[Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000",
-   "reward": "$3000",
+   "id": "7064734847",
+   "title": "[Bounty] [BOUNTY $5000] digitopia376-sketch/bounty-board#36 — [BOUNTY $5000] tenstorrent/",
+   "reward": "$5000",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4444",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4471",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7044267773",
-   "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#44",
+   "id": "7068314489",
+   "title": "[Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4478 — [Bounty] 🪙 [Web3] [BOU",
    "reward": "$3000",
    "deadline": "see issue",
-   "url": "https://github.com/digitopia376-sketch/bounty-board/issues/24",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4493",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7044267350",
-   "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#44",
+   "id": "7064743430",
+   "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4478 — [Bounty] 🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty",
    "reward": "$3000",
    "deadline": "see issue",
-   "url": "https://github.com/digitopia376-sketch/bounty-board/issues/23",
+   "url": "https://github.com/saidanihocine063-lab/floky-board/issues/41",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7044266905",
-   "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [B",
+   "id": "7064735958",
+   "title": "[Bounty] 🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza",
    "reward": "$3000",
    "deadline": "see issue",
-   "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4478",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7043549558",
-   "title": "[Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [Bou",
+   "id": "7064735453",
+   "title": "[Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#139 — 🪙 [Web3] [BOUNTY $3000] zhangjiayang68",
    "reward": "$3000",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4437",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4475",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7043549454",
-   "title": "[Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linea",
+   "id": "7064734516",
+   "title": "[Bounty] [BOUNTY $3000] digitopia376-sketch/bounty-board#24 — [BOUNTY $3000] zhangjiayang",
    "reward": "$3000",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4436",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4469",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7043549326",
-   "title": "[Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000",
+   "id": "7064734665",
+   "title": "[Bounty] [BOUNTY $3000] digitopia376-sketch/bounty-board#35 — [BOUNTY $3000] zhangjiayang",
    "reward": "$3000",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4435",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4470",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7040237109",
-   "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for D",
+   "id": "7064734363",
+   "title": "[Bounty] [BOUNTY $3000] digitopia376-sketch/bounty-board#23 — [BOUNTY $3000] zhangjiayang",
    "reward": "$3000",
    "deadline": "see issue",
-   "url": "https://github.com/digitopia376-sketch/bounty-board/issues/6",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4468",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7040236664",
-   "title": "[BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+   "id": "7064734194",
+   "title": "[Bounty] [BOUNTY $3000] digitopia376-sketch/bounty-board#22 — [BOUNTY $3000] zhangjiayang",
    "reward": "$3000",
    "deadline": "see issue",
-   "url": "https://github.com/digitopia376-sketch/bounty-board/issues/5",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4467",
    "agent_ok": null
   }
  ]
