@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T12:58:37+00:00",
+ "generated_at": "2026-12-18T22:09:12+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 63,
   "stellarator": 0,
-  "github": 33,
-  "opire": 1
+  "github": 37,
+  "opire": 5
  },
  "bounties": [
   {
@@ -386,6 +386,46 @@
   },
   {
    "source": "opire",
+   "id": "01M9AZQW943VYMC9ND6JS80Y4V",
+   "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arriv — TypeScript, Rust, Python",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01M92RKGTBVWPVEBWFHKWJ8R8Z",
+   "title": "Example: pre-pay check of an x402 endpoint in a CrewAI agent — TypeScript, Rust, Python",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01KSXXX60RR76RSSXZXD0F4AGF",
+   "title": "c1work",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/rodrigompy/bugb/issues/1",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01M92RMB4A8R14MEQ87QXFGK8M",
+   "title": "Example: pre-pay check of an x402 endpoint in a Mastra agent — TypeScript, Rust, Python",
+   "reward": "$50",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/3",
+   "agent_ok": true,
+   "value": 50.0
+  },
+  {
+   "source": "opire",
    "id": "01J42C08V4J78ZAWH8JH2RQS8G",
    "title": "research implementation for Windows — Rust",
    "reward": "$42",
@@ -393,6 +433,24 @@
    "url": "https://github.com/radumarias/rencfs/issues/3",
    "agent_ok": true,
    "value": 42.0
+  },
+  {
+   "source": "github",
+   "id": "7105518690",
+   "title": "[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance",
+   "reward": "$5000",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7102921023",
+   "title": "[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors",
+   "reward": "$5000",
+   "deadline": "see issue",
+   "url": "https://github.com/Directcode2/floky-board/issues/112",
+   "agent_ok": null
   },
   {
    "source": "github",
@@ -441,6 +499,24 @@
   },
   {
    "source": "github",
+   "id": "7105518460",
+   "title": "[Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec",
+   "reward": "$2000",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4526",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7102921540",
+   "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness",
+   "reward": "$2000",
+   "deadline": "see issue",
+   "url": "https://github.com/Directcode2/floky-board/issues/113",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
    "id": "7068314777",
    "title": "[Bounty] [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000",
    "reward": "$2000",
@@ -464,42 +540,6 @@
    "reward": "$430",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7074084736",
-   "title": "[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15",
-   "reward": "$430",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7074084941",
-   "title": "[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
-   "reward": "$430",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7074086379",
-   "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
-   "reward": "$300",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7074086033",
-   "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ",
-   "reward": "$300",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
    "agent_ok": null
   }
  ]
