@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T22:14:06+00:00",
+ "generated_at": "2026-12-18T05:35:49+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 64,
   "stellarator": 0,
   "github": 49,
-  "opire": 1
+  "opire": 5
  },
  "bounties": [
   {
@@ -383,6 +383,46 @@
     "High": 20000,
     "Medium": 1500
    }
+  },
+  {
+   "source": "opire",
+   "id": "01M9AZQW943VYMC9ND6JS80Y4V",
+   "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arriv — TypeScript, Rust, Python",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01M92RKGTBVWPVEBWFHKWJ8R8Z",
+   "title": "Example: pre-pay check of an x402 endpoint in a CrewAI agent — TypeScript, Rust, Python",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01KSXXX60RR76RSSXZXD0F4AGF",
+   "title": "c1work",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/rodrigompy/bugb/issues/1",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01M92RMB4A8R14MEQ87QXFGK8M",
+   "title": "Example: pre-pay check of an x402 endpoint in a Mastra agent — TypeScript, Rust, Python",
+   "reward": "$50",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/3",
+   "agent_ok": true,
+   "value": 50.0
   },
   {
    "source": "opire",
