@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-19T12:28:38+00:00",
+ "generated_at": "2026-12-19T21:28:05+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 63,
   "stellarator": 0,
-  "github": 36,
-  "opire": 5
+  "github": 35,
+  "opire": 1
  },
  "bounties": [
   {
@@ -386,46 +386,6 @@
   },
   {
    "source": "opire",
-   "id": "01M9AZQW943VYMC9ND6JS80Y4V",
-   "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arriv — TypeScript, Rust, Python",
-   "reward": "$100",
-   "deadline": "open until solved",
-   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
-   "agent_ok": true,
-   "value": 100.0
-  },
-  {
-   "source": "opire",
-   "id": "01M92RKGTBVWPVEBWFHKWJ8R8Z",
-   "title": "Example: pre-pay check of an x402 endpoint in a CrewAI agent — TypeScript, Rust, Python",
-   "reward": "$100",
-   "deadline": "open until solved",
-   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
-   "agent_ok": true,
-   "value": 100.0
-  },
-  {
-   "source": "opire",
-   "id": "01KSXXX60RR76RSSXZXD0F4AGF",
-   "title": "c1work",
-   "reward": "$100",
-   "deadline": "open until solved",
-   "url": "https://github.com/rodrigompy/bugb/issues/1",
-   "agent_ok": true,
-   "value": 100.0
-  },
-  {
-   "source": "opire",
-   "id": "01M92RMB4A8R14MEQ87QXFGK8M",
-   "title": "Example: pre-pay check of an x402 endpoint in a Mastra agent — TypeScript, Rust, Python",
-   "reward": "$50",
-   "deadline": "open until solved",
-   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/3",
-   "agent_ok": true,
-   "value": 50.0
-  },
-  {
-   "source": "opire",
    "id": "01J42C08V4J78ZAWH8JH2RQS8G",
    "title": "research implementation for Windows — Rust",
    "reward": "$42",
@@ -535,11 +495,11 @@
   },
   {
    "source": "github",
-   "id": "7074084736",
-   "title": "[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15",
+   "id": "7074084941",
+   "title": "[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
    "reward": "$430",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498",
    "agent_ok": null
   }
  ]
