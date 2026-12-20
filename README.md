@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-20T05:16:00+00:00 · 37 open items (superteam: 0, immunefi: 63, stellarator: 0, github: 26, opire: 1)_
+_Last refresh: 2026-12-20T12:34:33+00:00 · 37 open items (superteam: 0, immunefi: 63, stellarator: 0, github: 25, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -37,7 +37,6 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | github | $5000 | — | [[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518) |
 | github | $5000 | — | [[Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportuni](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502) |
 | github | $5000 | — | [[Bounty] [BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-elope](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4501) |
-| github | $5000 | — | [[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4496) |
 | github | $2000 | — | [[Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4526) |
 | github | $2000 | — | [[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness](https://github.com/Directcode2/floky-board/issues/113) |
 | github | $430 | — | [[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516) |
@@ -45,6 +44,7 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | github | $430 | — | [[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498) |
 | github | $300 | — | [[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506) |
 | github | $300 | — | [[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504) |
+| github | $200 | — | [[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505) |
 
 ## Why this exists
 

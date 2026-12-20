@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T05:16:00+00:00",
+ "generated_at": "2026-12-20T12:34:33+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 63,
   "stellarator": 0,
-  "github": 26,
+  "github": 25,
   "opire": 1
  },
  "bounties": [
@@ -432,15 +432,6 @@
   },
   {
    "source": "github",
-   "id": "7068314914",
-   "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000",
-   "reward": "$5000",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4496",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "7105518460",
    "title": "[Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec",
    "reward": "$2000",
@@ -500,6 +491,15 @@
    "reward": "$300",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7074086203",
+   "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
+   "reward": "$200",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
    "agent_ok": null
   }
  ]
