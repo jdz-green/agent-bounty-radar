@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T21:44:26+00:00",
+ "generated_at": "2026-12-21T05:52:19+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 63,
   "stellarator": 0,
-  "github": 25,
+  "github": 23,
   "opire": 1
  },
  "bounties": [
@@ -459,15 +459,6 @@
   },
   {
    "source": "github",
-   "id": "7074084941",
-   "title": "[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
-   "reward": "$430",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "7074086379",
    "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ",
    "reward": "$300",
@@ -500,6 +491,15 @@
    "reward": "$150",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4503",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7105518268",
+   "title": "[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose",
+   "reward": "$100",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525",
    "agent_ok": null
   }
  ]
