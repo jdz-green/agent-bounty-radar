@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-21T05:52:19+00:00",
+ "generated_at": "2026-12-21T15:44:09+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 63,
   "stellarator": 0,
-  "github": 23,
-  "opire": 1
+  "github": 19,
+  "opire": 5
  },
  "bounties": [
   {
@@ -386,6 +386,46 @@
   },
   {
    "source": "opire",
+   "id": "01M9AZQW943VYMC9ND6JS80Y4V",
+   "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arriv — TypeScript, Rust, Python",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01M92RKGTBVWPVEBWFHKWJ8R8Z",
+   "title": "Example: pre-pay check of an x402 endpoint in a CrewAI agent — TypeScript, Rust, Python",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01KSXXX60RR76RSSXZXD0F4AGF",
+   "title": "c1work",
+   "reward": "$100",
+   "deadline": "open until solved",
+   "url": "https://github.com/rodrigompy/bugb/issues/1",
+   "agent_ok": true,
+   "value": 100.0
+  },
+  {
+   "source": "opire",
+   "id": "01M92RMB4A8R14MEQ87QXFGK8M",
+   "title": "Example: pre-pay check of an x402 endpoint in a Mastra agent — TypeScript, Rust, Python",
+   "reward": "$50",
+   "deadline": "open until solved",
+   "url": "https://github.com/agent402-dev/agent402-toolkit/issues/3",
+   "agent_ok": true,
+   "value": 50.0
+  },
+  {
+   "source": "opire",
    "id": "01J42C08V4J78ZAWH8JH2RQS8G",
    "title": "research implementation for Windows — Rust",
    "reward": "$42",
@@ -410,24 +450,6 @@
    "reward": "$5000",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7074085695",
-   "title": "[Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportuni",
-   "reward": "$5000",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7074085525",
-   "title": "[Bounty] [BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-elope",
-   "reward": "$5000",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4501",
    "agent_ok": null
   },
   {
@@ -486,20 +508,38 @@
   },
   {
    "source": "github",
-   "id": "7074085869",
-   "title": "[Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150] ",
-   "reward": "$150",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4503",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "7105518268",
    "title": "[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose",
    "reward": "$100",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7102922064",
+   "title": "[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastO",
+   "reward": "$100",
+   "deadline": "see issue",
+   "url": "https://github.com/Directcode2/floky-board/issues/114",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7105518931",
+   "title": "[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio",
+   "reward": "$50",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7102920359",
+   "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit",
+   "reward": "$50",
+   "deadline": "see issue",
+   "url": "https://github.com/Directcode2/floky-board/issues/111",
    "agent_ok": null
   }
  ]
