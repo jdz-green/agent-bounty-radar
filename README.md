@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-21T15:44:09+00:00 · 41 open items (superteam: 0, immunefi: 63, stellarator: 0, github: 19, opire: 5)_
+_Last refresh: 2026-12-22T00:46:47+00:00 · 27 open items (superteam: 0, immunefi: 63, stellarator: 0, github: 2, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -32,23 +32,9 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $1,000,000 max | $20,000 Med | [Stader for ETH — max $1,000,000](https://immunefi.com/bug-bounty/staderforeth/information/) |
 | immunefi | $1,000,000 max | $5,000 Med | [Lista DAO — max $1,000,000](https://immunefi.com/bug-bounty/listadao/information/) |
 | immunefi | $1,000,000 max | $1,500 Med | [PancakeSwap — max $1,000,000](https://immunefi.com/bug-bounty/pancakeswap/information/) |
-| opire | $100 | — | [Example: an agent framework buys a job with a seller bond and claims it when nothing arriv — TypeScript, Rust, Python](https://github.com/agent402-dev/agent402-toolkit/issues/26) |
-| opire | $100 | — | [Example: pre-pay check of an x402 endpoint in a CrewAI agent — TypeScript, Rust, Python](https://github.com/agent402-dev/agent402-toolkit/issues/2) |
-| opire | $100 | — | [c1work](https://github.com/rodrigompy/bugb/issues/1) |
-| opire | $50 | — | [Example: pre-pay check of an x402 endpoint in a Mastra agent — TypeScript, Rust, Python](https://github.com/agent402-dev/agent402-toolkit/issues/3) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
-| github | $5000 | — | [[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527) |
-| github | $5000 | — | [[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518) |
-| github | $2000 | — | [[Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4526) |
-| github | $2000 | — | [[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness](https://github.com/Directcode2/floky-board/issues/113) |
-| github | $430 | — | [[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516) |
-| github | $300 | — | [[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506) |
-| github | $300 | — | [[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504) |
-| github | $200 | — | [[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505) |
-| github | $100 | — | [[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525) |
-| github | $100 | — | [[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastO](https://github.com/Directcode2/floky-board/issues/114) |
-| github | $50 | — | [[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528) |
-| github | $50 | — | [[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit](https://github.com/Directcode2/floky-board/issues/111) |
+| github | $5 | — | [[options] Restrict an option to a set of choices ($5 bounty)](https://github.com/dmarzzz/bounty-flagstem/issues/5) |
+| github | $5 | — | [[options] Short options written together ($5 bounty)](https://github.com/decentralpark1/bounty-argreed/issues/2) |
 
 ## Why this exists
 
