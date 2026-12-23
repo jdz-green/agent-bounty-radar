@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-23T14:01:31+00:00 · 26 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 1, opire: 1)_
+_Last refresh: 2026-12-23T23:12:03+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 40, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -33,7 +33,18 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $1,000,000 max | $5,000 Med | [Lista DAO — max $1,000,000](https://immunefi.com/bug-bounty/listadao/information/) |
 | immunefi | $1,000,000 max | $1,500 Med | [PancakeSwap — max $1,000,000](https://immunefi.com/bug-bounty/pancakeswap/information/) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
-| github | $5 | — | [[options] Restrict an option to a set of choices ($5 bounty)](https://github.com/dmarzzz/bounty-flagstem/issues/5) |
+| github | $875 | — | [[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555) |
+| github | $875 | — | [[BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-](https://github.com/digitopia376-sketch/bounty-board/issues/81) |
+| github | $400 | — | [[Bounty] [BOUNTY $400] vivirony955/ShopVerse#42 — Bounty proposal: Indonesia region pack ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4538) |
+| github | $400 | — | [[BOUNTY $400] vivirony955/ShopVerse#42 — Bounty proposal: Indonesia region pack (`shopverse-id`) — PPN TaxStrategy, IDR ](https://github.com/digitopia376-sketch/bounty-board/issues/98) |
+| github | $250 | — | [[Bounty] [BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation g](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4540) |
+| github | $250 | — | [[BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation guide: Guardian policies and VC issuance ](https://github.com/digitopia376-sketch/bounty-board/issues/96) |
+| github | $150 | — | [[Bounty] [BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper Trading &](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4541) |
+| github | $150 | — | [[BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper Trading & Risk Limits - US$150 proposal](https://github.com/digitopia376-sketch/bounty-board/issues/95) |
+| github | $100 | — | [[Bounty] [BOUNTY $100] urllib3/urllib3#5486 — [Bounty proposal] Simplified Chinese README](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4544) |
+| github | $100 | — | [[Bounty] [BOUNTY $100] firecrawl/firecrawl#6601 — [BOUNTY][Docs] Arabic README (README.ar](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4539) |
+| github | $100 | — | [[BOUNTY $100] firecrawl/firecrawl#6601 — [BOUNTY][Docs] Arabic README (README.ar.md) - US$100 proposal](https://github.com/digitopia376-sketch/bounty-board/issues/97) |
+| github | $100 | — | [[BOUNTY $100] urllib3/urllib3#5486 — [Bounty proposal] Simplified Chinese README (README.zh-CN.md) — $100](https://github.com/digitopia376-sketch/bounty-board/issues/92) |
 
 ## Why this exists
 
