@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-23T06:13:20+00:00 · 27 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 2, opire: 1)_
+_Last refresh: 2026-12-23T14:01:31+00:00 · 26 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 1, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -34,7 +34,6 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $1,000,000 max | $1,500 Med | [PancakeSwap — max $1,000,000](https://immunefi.com/bug-bounty/pancakeswap/information/) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
 | github | $5 | — | [[options] Restrict an option to a set of choices ($5 bounty)](https://github.com/dmarzzz/bounty-flagstem/issues/5) |
-| github | $5 | — | [[options] Short options written together ($5 bounty)](https://github.com/decentralpark1/bounty-argreed/issues/2) |
 
 ## Why this exists
 
