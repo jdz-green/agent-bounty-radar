@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T06:21:05+00:00",
+ "generated_at": "2026-12-24T18:55:03+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 62,
   "stellarator": 0,
-  "github": 27,
+  "github": 31,
   "opire": 1
  },
  "bounties": [
@@ -405,15 +405,6 @@
   },
   {
    "source": "github",
-   "id": "7227798045",
-   "title": "[Bounty] [BOUNTY $400] vivirony955/ShopVerse#42 — Bounty proposal: Indonesia region pack ",
-   "reward": "$400",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4538",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "7227798398",
    "title": "[Bounty] [BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation g",
    "reward": "$250",
@@ -477,29 +468,38 @@
   },
   {
    "source": "github",
-   "id": "7232985924",
-   "title": "[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
+   "id": "7239657341",
+   "title": "[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
    "reward": "$50",
    "deadline": "see issue",
-   "url": "https://github.com/Directcode2/floky-board/issues/117",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7232985286",
-   "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+   "id": "7239657129",
+   "title": "[Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
    "reward": "$50",
    "deadline": "see issue",
-   "url": "https://github.com/Directcode2/floky-board/issues/116",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7232918334",
-   "title": "🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+   "id": "7239657008",
+   "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
    "reward": "$50",
    "deadline": "see issue",
-   "url": "https://github.com/alfrexo95/bounty-bot/issues/142",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7239656855",
+   "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob",
+   "reward": "$50",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556",
    "agent_ok": null
   }
  ]
