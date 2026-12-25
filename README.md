@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-24T18:55:03+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 31, opire: 1)_
+_Last refresh: 2026-12-25T06:23:19+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 27, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -34,17 +34,17 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $1,000,000 max | $1,500 Med | [PancakeSwap — max $1,000,000](https://immunefi.com/bug-bounty/pancakeswap/information/) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
 | github | $875 | — | [[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555) |
-| github | $250 | — | [[Bounty] [BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation g](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4540) |
-| github | $150 | — | [[Bounty] [BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper Trading &](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4541) |
 | github | $100 | — | [[Bounty] [BOUNTY $100] urllib3/urllib3#5486 — [Bounty proposal] Simplified Chinese README](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4544) |
-| github | $100 | — | [[Bounty] [BOUNTY $100] firecrawl/firecrawl#6601 — [BOUNTY][Docs] Arabic README (README.ar](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4539) |
 | github | $75 | — | [[Bounty] [BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) deployment ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554) |
 | github | $75 | — | [[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 — [BOUNTY][Docs] Arabic (ar) README (](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552) |
-| github | $75 | — | [[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified Chinese R](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4542) |
-| github | $50 | — | [[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559) |
+| github | $50 | — | [[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de HyperCode (bo](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561) |
 | github | $50 | — | [[Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558) |
-| github | $50 | — | [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557) |
+| github | $50 | — | [[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559) |
 | github | $50 | — | [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556) |
+| github | $50 | — | [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557) |
+| github | $50 | — | [[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/Directcode2/floky-board/issues/117) |
+| github | $50 | — | [[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Directcode2/floky-board/issues/116) |
+| github | $50 | — | [🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/alfrexo95/bounty-bot/issues/142) |
 
 ## Why this exists
 

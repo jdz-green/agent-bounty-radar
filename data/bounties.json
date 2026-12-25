@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T18:55:03+00:00",
+ "generated_at": "2026-12-25T06:23:19+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 62,
   "stellarator": 0,
-  "github": 31,
+  "github": 27,
   "opire": 1
  },
  "bounties": [
@@ -405,38 +405,11 @@
   },
   {
    "source": "github",
-   "id": "7227798398",
-   "title": "[Bounty] [BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation g",
-   "reward": "$250",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4540",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7227798565",
-   "title": "[Bounty] [BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper Trading &",
-   "reward": "$150",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4541",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "7227799136",
    "title": "[Bounty] [BOUNTY $100] urllib3/urllib3#5486 — [Bounty proposal] Simplified Chinese README",
    "reward": "$100",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4544",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7227798229",
-   "title": "[Bounty] [BOUNTY $100] firecrawl/firecrawl#6601 — [BOUNTY][Docs] Arabic README (README.ar",
-   "reward": "$100",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4539",
    "agent_ok": null
   },
   {
@@ -459,20 +432,11 @@
   },
   {
    "source": "github",
-   "id": "7227798764",
-   "title": "[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified Chinese R",
-   "reward": "$75",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4542",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7239657341",
-   "title": "[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
+   "id": "7259613163",
+   "title": "[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de HyperCode (bo",
    "reward": "$50",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561",
    "agent_ok": null
   },
   {
@@ -486,11 +450,11 @@
   },
   {
    "source": "github",
-   "id": "7239657008",
-   "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
+   "id": "7239657341",
+   "title": "[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
    "reward": "$50",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559",
    "agent_ok": null
   },
   {
@@ -500,6 +464,42 @@
    "reward": "$50",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7239657008",
+   "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
+   "reward": "$50",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7232985924",
+   "title": "[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
+   "reward": "$50",
+   "deadline": "see issue",
+   "url": "https://github.com/Directcode2/floky-board/issues/117",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7232985286",
+   "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+   "reward": "$50",
+   "deadline": "see issue",
+   "url": "https://github.com/Directcode2/floky-board/issues/116",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7232918334",
+   "title": "🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+   "reward": "$50",
+   "deadline": "see issue",
+   "url": "https://github.com/alfrexo95/bounty-bot/issues/142",
    "agent_ok": null
   }
  ]
