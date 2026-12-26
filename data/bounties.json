@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T13:25:03+00:00",
+ "generated_at": "2026-12-26T22:00:30+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 62,
   "stellarator": 0,
-  "github": 35,
+  "github": 47,
   "opire": 1
  },
  "bounties": [
@@ -396,6 +396,60 @@
   },
   {
    "source": "github",
+   "id": "7298089256",
+   "title": "[BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
+   "reward": "$20000",
+   "deadline": "see issue",
+   "url": "https://github.com/Directcode2/floky-board/issues/119",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7298070011",
+   "title": "🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
+   "reward": "$20000",
+   "deadline": "see issue",
+   "url": "https://github.com/alfrexo95/bounty-bot/issues/146",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7295490993",
+   "title": "[Bounty] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Ficti",
+   "reward": "$20000",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4586",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7294395580",
+   "title": "[BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL)",
+   "reward": "$20000",
+   "deadline": "see issue",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/144",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7291043243",
+   "title": "[Bounty] [BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qual",
+   "reward": "$200",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4577",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7291043092",
+   "title": "[Bounty] [BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Wi",
+   "reward": "$200",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4576",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
    "id": "7289171517",
    "title": "[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?",
    "reward": "$200",
@@ -414,92 +468,38 @@
   },
   {
    "source": "github",
+   "id": "7296006290",
+   "title": "[BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a late pl",
+   "reward": "$100",
+   "deadline": "see issue",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/148",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7295490710",
+   "title": "[Bounty] [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md In",
+   "reward": "$100",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4584",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7295166518",
+   "title": "[BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md Indonesian translation — $100",
+   "reward": "$100",
+   "deadline": "see issue",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/146",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
    "id": "7285364055",
    "title": "[Bounty] [BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnable validat",
    "reward": "$100",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4572",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7280841083",
-   "title": "[Bounty] [BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: do",
-   "reward": "$100",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4565",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7280841265",
-   "title": "[Bounty] [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] ",
-   "reward": "$75",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4566",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7277822536",
-   "title": "[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] Python LangGraph buyer-agent quickstart ",
-   "reward": "$75",
-   "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/119",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7285955458",
-   "title": "[BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/136",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7265596520",
-   "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNT",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7265596386",
-   "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4562",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7265579204",
-   "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/118",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7265578563",
-   "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/117",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7259613163",
-   "title": "[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de HyperCode (bo",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561",
    "agent_ok": null
   }
  ]
