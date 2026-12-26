@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T06:10:17+00:00",
+ "generated_at": "2026-12-26T13:25:03+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 62,
   "stellarator": 0,
-  "github": 33,
+  "github": 35,
   "opire": 1
  },
  "bounties": [
@@ -396,11 +396,29 @@
   },
   {
    "source": "github",
-   "id": "7282216943",
-   "title": "[BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnable validation + serialization example with inje",
+   "id": "7289171517",
+   "title": "[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?",
+   "reward": "$200",
+   "deadline": "see issue",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/142",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7289171175",
+   "title": "[BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?",
+   "reward": "$200",
+   "deadline": "see issue",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/141",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7285364055",
+   "title": "[Bounty] [BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnable validat",
    "reward": "$100",
    "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/128",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4572",
    "agent_ok": null
   },
   {
@@ -410,15 +428,6 @@
    "reward": "$100",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4565",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7278435701",
-   "title": "[BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: document pnpm/bun install alongside npm",
-   "reward": "$100",
-   "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/121",
    "agent_ok": null
   },
   {
@@ -437,6 +446,15 @@
    "reward": "$75",
    "deadline": "see issue",
    "url": "https://github.com/Bx1-dev/bounty-board/issues/119",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7285955458",
+   "title": "[BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a",
+   "reward": "$50",
+   "deadline": "see issue",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/136",
    "agent_ok": null
   },
   {
@@ -482,24 +500,6 @@
    "reward": "$50",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7239657129",
-   "title": "[Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7239657341",
-   "title": "[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559",
    "agent_ok": null
   }
  ]
