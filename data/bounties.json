@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T18:48:53+00:00",
+ "generated_at": "2026-12-26T06:10:17+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 62,
   "stellarator": 0,
-  "github": 22,
+  "github": 33,
   "opire": 1
  },
  "bounties": [
@@ -396,20 +396,47 @@
   },
   {
    "source": "github",
-   "id": "7227801457",
-   "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ",
-   "reward": "$875",
+   "id": "7282216943",
+   "title": "[BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnable validation + serialization example with inje",
+   "reward": "$100",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/128",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7227801224",
-   "title": "[Bounty] [BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) deployment ",
+   "id": "7280841083",
+   "title": "[Bounty] [BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: do",
+   "reward": "$100",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4565",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7278435701",
+   "title": "[BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: document pnpm/bun install alongside npm",
+   "reward": "$100",
+   "deadline": "see issue",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/121",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7280841265",
+   "title": "[Bounty] [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] ",
    "reward": "$75",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4566",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7277822536",
+   "title": "[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] Python LangGraph buyer-agent quickstart ",
+   "reward": "$75",
+   "deadline": "see issue",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/119",
    "agent_ok": null
   },
   {
@@ -459,15 +486,6 @@
   },
   {
    "source": "github",
-   "id": "7239657341",
-   "title": "[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "7239657129",
    "title": "[Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
    "reward": "$50",
@@ -477,29 +495,11 @@
   },
   {
    "source": "github",
-   "id": "7239657008",
-   "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
+   "id": "7239657341",
+   "title": "[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
    "reward": "$50",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7239656855",
-   "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7232985924",
-   "title": "[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop",
-   "reward": "$50",
-   "deadline": "see issue",
-   "url": "https://github.com/Directcode2/floky-board/issues/117",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559",
    "agent_ok": null
   }
  ]

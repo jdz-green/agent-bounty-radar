@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-25T18:48:53+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 22, opire: 1)_
+_Last refresh: 2026-12-26T06:10:17+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 33, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -33,18 +33,18 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $1,000,000 max | $5,000 Med | [Lista DAO — max $1,000,000](https://immunefi.com/bug-bounty/listadao/information/) |
 | immunefi | $1,000,000 max | $1,500 Med | [PancakeSwap — max $1,000,000](https://immunefi.com/bug-bounty/pancakeswap/information/) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
-| github | $875 | — | [[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555) |
-| github | $75 | — | [[Bounty] [BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) deployment ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554) |
+| github | $100 | — | [[BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnable validation + serialization example with inje](https://github.com/Bx1-dev/bounty-board/issues/128) |
+| github | $100 | — | [[Bounty] [BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: do](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4565) |
+| github | $100 | — | [[BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: document pnpm/bun install alongside npm](https://github.com/Bx1-dev/bounty-board/issues/121) |
+| github | $75 | — | [[Bounty] [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4566) |
+| github | $75 | — | [[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] Python LangGraph buyer-agent quickstart ](https://github.com/Bx1-dev/bounty-board/issues/119) |
 | github | $50 | — | [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNT](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563) |
 | github | $50 | — | [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4562) |
 | github | $50 | — | [[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Bx1-dev/bounty-board/issues/118) |
 | github | $50 | — | [[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm](https://github.com/Bx1-dev/bounty-board/issues/117) |
 | github | $50 | — | [[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de HyperCode (bo](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561) |
-| github | $50 | — | [[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559) |
 | github | $50 | — | [[Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558) |
-| github | $50 | — | [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557) |
-| github | $50 | — | [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556) |
-| github | $50 | — | [[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/Directcode2/floky-board/issues/117) |
+| github | $50 | — | [[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559) |
 
 ## Why this exists
 
