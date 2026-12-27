@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T13:35:09+00:00",
+ "generated_at": "2026-12-27T22:26:25+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 62,
   "stellarator": 0,
-  "github": 44,
+  "github": 42,
   "opire": 1
  },
  "bounties": [
@@ -396,15 +396,6 @@
   },
   {
    "source": "github",
-   "id": "7298858861",
-   "title": "[Bounty] 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
-   "reward": "$20000",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4589",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "7305980587",
    "title": "[Bounty] [BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25",
    "reward": "$500",
@@ -500,6 +491,15 @@
    "reward": "$250",
    "deadline": "see issue",
    "url": "https://github.com/Bx1-dev/bounty-board/issues/158",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7304382649",
+   "title": "[BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest",
+   "reward": "$250",
+   "deadline": "see issue",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/157",
    "agent_ok": null
   }
  ]
