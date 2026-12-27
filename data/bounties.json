@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T22:00:30+00:00",
+ "generated_at": "2026-12-27T05:57:50+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 62,
   "stellarator": 0,
-  "github": 47,
+  "github": 42,
   "opire": 1
  },
  "bounties": [
@@ -396,6 +396,24 @@
   },
   {
    "source": "github",
+   "id": "7298858861",
+   "title": "[Bounty] 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
+   "reward": "$20000",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4589",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7298858704",
+   "title": "[Bounty] [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking",
+   "reward": "$20000",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4588",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
    "id": "7298089256",
    "title": "[BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
    "reward": "$20000",
@@ -432,74 +450,56 @@
   },
   {
    "source": "github",
-   "id": "7291043243",
-   "title": "[Bounty] [BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qual",
-   "reward": "$200",
+   "id": "7304444422",
+   "title": "[BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27",
+   "reward": "$250",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4577",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/159",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7291043092",
-   "title": "[Bounty] [BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Wi",
-   "reward": "$200",
+   "id": "7304444118",
+   "title": "[BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27",
+   "reward": "$250",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4576",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/158",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7289171517",
-   "title": "[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?",
-   "reward": "$200",
+   "id": "7304382649",
+   "title": "[BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest",
+   "reward": "$250",
    "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/142",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/157",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7289171175",
-   "title": "[BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?",
-   "reward": "$200",
+   "id": "7304382370",
+   "title": "[BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20",
+   "reward": "$150",
    "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/141",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/156",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7296006290",
-   "title": "[BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a late pl",
+   "id": "7301620783",
+   "title": "[Bounty] [BOUNTY $100] UniflexAI/tinynav#310 — MPC alternative for the control-node bount",
    "reward": "$100",
    "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/148",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4592",
    "agent_ok": null
   },
   {
    "source": "github",
-   "id": "7295490710",
-   "title": "[Bounty] [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md In",
+   "id": "7300999606",
+   "title": "[BOUNTY $100] UniflexAI/tinynav#310 — MPC alternative for the control-node bounty: offline validation and eligibility",
    "reward": "$100",
    "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4584",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7295166518",
-   "title": "[BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md Indonesian translation — $100",
-   "reward": "$100",
-   "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/146",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7285364055",
-   "title": "[Bounty] [BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnable validat",
-   "reward": "$100",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4572",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/154",
    "agent_ok": null
   }
  ]
