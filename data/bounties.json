@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T22:26:25+00:00",
+ "generated_at": "2026-12-28T06:54:22+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 62,
   "stellarator": 0,
-  "github": 42,
+  "github": 45,
   "opire": 1
  },
  "bounties": [
@@ -396,6 +396,24 @@
   },
   {
    "source": "github",
+   "id": "7322236398",
+   "title": "[Bounty] [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked",
+   "reward": "$2665.98",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4618",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7320592019",
+   "title": "[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked",
+   "reward": "$2665.98",
+   "deadline": "see issue",
+   "url": "https://github.com/Bx1-dev/bounty-board/issues/175",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
    "id": "7305980587",
    "title": "[Bounty] [BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25",
    "reward": "$500",
@@ -482,24 +500,6 @@
    "reward": "$250",
    "deadline": "see issue",
    "url": "https://github.com/Bx1-dev/bounty-board/issues/159",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7304444118",
-   "title": "[BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27",
-   "reward": "$250",
-   "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/158",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7304382649",
-   "title": "[BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest",
-   "reward": "$250",
-   "deadline": "see issue",
-   "url": "https://github.com/Bx1-dev/bounty-board/issues/157",
    "agent_ok": null
   }
  ]

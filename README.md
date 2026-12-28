@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-27T22:26:25+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 42, opire: 1)_
+_Last refresh: 2026-12-28T06:54:22+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 45, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -33,6 +33,8 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $1,000,000 max | $5,000 Med | [Lista DAO — max $1,000,000](https://immunefi.com/bug-bounty/listadao/information/) |
 | immunefi | $1,000,000 max | $1,500 Med | [PancakeSwap — max $1,000,000](https://immunefi.com/bug-bounty/pancakeswap/information/) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
+| github | $2665.98 | — | [[Bounty] [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4618) |
+| github | $2665.98 | — | [[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/Bx1-dev/bounty-board/issues/175) |
 | github | $500 | — | [[Bounty] [BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4599) |
 | github | $500 | — | [[BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25](https://github.com/Bx1-dev/bounty-board/issues/160) |
 | github | $400 | — | [[Bounty] [BOUNTY $400] bad-antics/lateralus-lang#3060 — [bounty] package-registry-mvp](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4598) |
@@ -43,8 +45,6 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | github | $250 | — | [[Bounty] [BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4601) |
 | github | $250 | — | [[Bounty] [BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4600) |
 | github | $250 | — | [[BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27](https://github.com/Bx1-dev/bounty-board/issues/159) |
-| github | $250 | — | [[BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27](https://github.com/Bx1-dev/bounty-board/issues/158) |
-| github | $250 | — | [[BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest](https://github.com/Bx1-dev/bounty-board/issues/157) |
 
 ## Why this exists
 
