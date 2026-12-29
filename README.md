@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2026-12-28T22:40:22+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 44, opire: 1)_
+_Last refresh: 2026-12-29T07:21:50+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 20, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -34,17 +34,17 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $1,000,000 max | $1,500 Med | [PancakeSwap — max $1,000,000](https://immunefi.com/bug-bounty/pancakeswap/information/) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
 | github | $2665.98 | — | [[Bounty] [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4618) |
-| github | $2665.98 | — | [[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/Bx1-dev/bounty-board/issues/175) |
 | github | $300 | — | [[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#3280 — [bounty] lsp-hover-signatures](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4630) |
-| github | $300 | — | [[BOUNTY $300] bad-antics/lateralus-lang#3280 — [bounty] lsp-hover-signatures](https://github.com/Bx1-dev/bounty-board/issues/191) |
 | github | $250 | — | [[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4628) |
-| github | $250 | — | [[BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest](https://github.com/Bx1-dev/bounty-board/issues/194) |
 | github | $250 | — | [[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4623) |
-| github | $250 | — | [[BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest](https://github.com/Bx1-dev/bounty-board/issues/181) |
 | github | $200 | — | [[Bounty] [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4619) |
-| github | $200 | — | [[BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)](https://github.com/Bx1-dev/bounty-board/issues/174) |
 | github | $110 | — | [[Bounty] [BOUNTY $110] titantf/titan#4838 — Contract designer: "Untitled bounty", and the](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4624) |
-| github | $110 | — | [[BOUNTY $110] titantf/titan#4838 — Contract designer: "Untitled bounty", and the pay button writes $110.00 credits](https://github.com/Bx1-dev/bounty-board/issues/200) |
+| github | $100 | — | [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635) |
+| github | $100 | — | [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4627) |
+| github | $25 | — | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637) |
+| github | $25 | — | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636) |
+| github | $25 | — | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — detecting s](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634) |
+| github | $25 | — | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3270 — [bounty] automorphic: Python-to-La](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4633) |
 
 ## Why this exists
 
