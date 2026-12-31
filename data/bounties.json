@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T23:33:47+00:00",
+ "generated_at": "2026-12-31T06:45:23+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 62,
   "stellarator": 0,
-  "github": 21,
+  "github": 20,
   "opire": 1
  },
  "bounties": [
