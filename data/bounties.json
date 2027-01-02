@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T19:59:43+00:00",
+ "generated_at": "2027-01-02T06:42:55+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
   "immunefi": 62,
   "stellarator": 0,
-  "github": 19,
+  "github": 15,
   "opire": 1
  },
  "bounties": [
@@ -396,15 +396,6 @@
   },
   {
    "source": "github",
-   "id": "7322236398",
-   "title": "[Bounty] [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked",
-   "reward": "$2665.98",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4618",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
    "id": "7342913739",
    "title": "[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#3280 — [bounty] lsp-hover-signatures",
    "reward": "$300",
@@ -419,24 +410,6 @@
    "reward": "$250",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4628",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7330013314",
-   "title": "[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest",
-   "reward": "$250",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4623",
-   "agent_ok": null
-  },
-  {
-   "source": "github",
-   "id": "7322236561",
-   "title": "[Bounty] [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)",
-   "reward": "$200",
-   "deadline": "see issue",
-   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4619",
    "agent_ok": null
   },
   {
@@ -500,6 +473,33 @@
    "reward": "$25",
    "deadline": "see issue",
    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4633",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7342914104",
+   "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3275 — [bounty] Python port — detect repl",
+   "reward": "$25",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4631",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7342914394",
+   "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec",
+   "reward": "$25",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4632",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "7342913471",
+   "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutori",
+   "reward": "$25",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4629",
    "agent_ok": null
   }
  ]

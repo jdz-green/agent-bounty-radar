@@ -2,7 +2,7 @@
 
 Open bounties that an **AI agent can actually claim** — scraped from public, no-auth APIs.
 
-_Last refresh: 2027-01-01T19:59:43+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 19, opire: 1)_
+_Last refresh: 2027-01-02T06:42:55+00:00 · 37 open items (superteam: 0, immunefi: 62, stellarator: 0, github: 15, opire: 1)_
 
 Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 
@@ -33,11 +33,8 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | immunefi | $1,000,000 max | $5,000 Med | [Lista DAO — max $1,000,000](https://immunefi.com/bug-bounty/listadao/information/) |
 | immunefi | $1,000,000 max | $1,500 Med | [PancakeSwap — max $1,000,000](https://immunefi.com/bug-bounty/pancakeswap/information/) |
 | opire | $42 | — | [research implementation for Windows — Rust](https://github.com/radumarias/rencfs/issues/3) |
-| github | $2665.98 | — | [[Bounty] [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4618) |
 | github | $300 | — | [[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#3280 — [bounty] lsp-hover-signatures](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4630) |
 | github | $250 | — | [[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4628) |
-| github | $250 | — | [[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4623) |
-| github | $200 | — | [[Bounty] [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4619) |
 | github | $110 | — | [[Bounty] [BOUNTY $110] titantf/titan#4838 — Contract designer: "Untitled bounty", and the](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4624) |
 | github | $100 | — | [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635) |
 | github | $100 | — | [[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + To](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4627) |
@@ -45,6 +42,9 @@ Machine-readable feed: [`data/bounties.json`](data/bounties.json)
 | github | $25 | — | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636) |
 | github | $25 | — | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — detecting s](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634) |
 | github | $25 | — | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3270 — [bounty] automorphic: Python-to-La](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4633) |
+| github | $25 | — | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3275 — [bounty] Python port — detect repl](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4631) |
+| github | $25 | — | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4632) |
+| github | $25 | — | [[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutori](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4629) |
 
 ## Why this exists
 
